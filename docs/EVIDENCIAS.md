@@ -87,7 +87,12 @@ node docs/pruebas/prueba-api.mjs                              # contra https://g
 node docs/pruebas/prueba-api.mjs http://127.0.0.1:8000/api    # contra el backend local
 ```
 
-Ejecución del 30/11/2026 contra el backend local (SQLite, datos de `migrate --seed`): **37 verificaciones correctas, 0 fallas**.
+Ejecuciones del 30/11/2026:
+
+| Contra | Resultado |
+|---|---|
+| API publicada en Render + Neon | **37 verificaciones correctas, 0 fallas** (dejó el equipo `PF-20261130161647` y la solicitud id 6) |
+| Backend local (SQLite, datos de `migrate --seed`) | **37 verificaciones correctas, 0 fallas** |
 
 Cada ejecución deja en la base de datos un equipo `PF-<fecha>` y una solicitud "PRUEBA FINAL no enciende", lo que demuestra que los datos se conservan en PostgreSQL.
 
@@ -98,7 +103,7 @@ Cada ejecución deja en la base de datos un equipo `PF-<fecha>` y una solicitud 
 | API publicada | Abrir https://galaxia-soporte-api.onrender.com/api → `{"nombre":"API Soporte Técnico · Galaxia Seguridad","version":"1.0","estado":"ok"}` |
 | Salud del servidor | https://galaxia-soporte-api.onrender.com/up → 200 |
 | Datos persistentes | Crear un equipo o una solicitud desde el APK, cerrar la app, volver a entrar (o entrar desde otro teléfono): el registro sigue ahí porque está en PostgreSQL (Neon) |
-| APK | Enlace de descarga en [DESPLIEGUE.md](DESPLIEGUE.md#estado-actual-del-despliegue) |
+| APK final | https://expo.dev/artifacts/eas/fTE_L7lalqMk1cQ6ejHRvIPkZQJGuh9x6hlNgmTtcBs.apk |
 
 ## 5. Guion para la demostración en vivo
 

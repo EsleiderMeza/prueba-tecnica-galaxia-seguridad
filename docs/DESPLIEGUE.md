@@ -65,9 +65,10 @@ Las migraciones y los datos de prueba se ejecutan solos. Usuarios de prueba (cla
 | API | https://galaxia-soporte-api.onrender.com (comprobación: `/up`) |
 | Base de datos | Neon, proyecto `galaxia-soporte` (AWS US East 2, Ohio) |
 | Proyecto EAS | `@esleidermeza/galaxia-soporte` |
-| Primer APK (26 nov 2026) | https://expo.dev/accounts/esleidermeza/projects/galaxia-soporte/builds/d774504c-63e3-47fb-ae34-97c322a467ca |
+| **APK final (30 nov 2026)** | Descarga directa: https://expo.dev/artifacts/eas/fTE_L7lalqMk1cQ6ejHRvIPkZQJGuh9x6hlNgmTtcBs.apk · Página del build con QR: https://expo.dev/accounts/esleidermeza/projects/galaxia-soporte/builds/fdb0531a-4f34-41a4-992e-03d5a7eeac4c |
+| Primer APK (26 nov 2026, sin la paleta final) | https://expo.dev/accounts/esleidermeza/projects/galaxia-soporte/builds/d774504c-63e3-47fb-ae34-97c322a467ca |
 
-La primera vez, `eas build` crea el proyecto en Expo y agrega su `projectId` a `app-movil/app.json`; conviene subir ese cambio al repositorio para que los siguientes builds usen el mismo proyecto. Para un APK nuevo basta repetir `npx eas-cli@latest build -p android --profile preview` dentro de `app-movil`.
+La primera vez, `eas build` crea el proyecto en Expo y agrega su `projectId` a `app-movil/app.json` (ya está guardado en el repositorio, en `extra.eas.projectId`). Para un APK nuevo basta repetir `npx eas-cli@latest build -p android --profile preview` dentro de `app-movil`.
 
 ## Limitaciones del plan gratuito
 

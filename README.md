@@ -6,7 +6,7 @@ Sistema de gestión de soporte técnico e inventario tecnológico: app móvil Re
 
 | Entregable | Dónde |
 |---|---|
-| App instalable (APK Android) | Enlace en [`docs/DESPLIEGUE.md`](docs/DESPLIEGUE.md#estado-actual-del-despliegue) |
+| App instalable (APK Android) | Descarga directa: https://expo.dev/artifacts/eas/fTE_L7lalqMk1cQ6ejHRvIPkZQJGuh9x6hlNgmTtcBs.apk (página del build con código QR: https://expo.dev/accounts/esleidermeza/projects/galaxia-soporte/builds/fdb0531a-4f34-41a4-992e-03d5a7eeac4c) |
 | URL pública del backend | https://galaxia-soporte-api.onrender.com/api (salud: [`/up`](https://galaxia-soporte-api.onrender.com/up)) |
 | Credenciales de prueba | Contraseña `password` para todas: `admin@galaxia.com` (administrador), `tecnico@galaxia.com` y `tecnico2@galaxia.com` (técnicos), `usuario@galaxia.com` (usuario) |
 | Documentación completa | [`docs/README.md`](docs/README.md): manual técnico, de instalación y de usuario, API, diagrama entidad-relación, despliegue y evidencias |

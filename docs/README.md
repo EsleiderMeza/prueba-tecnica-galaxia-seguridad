@@ -19,7 +19,7 @@ Documentación entregada para la prueba técnica de Galaxia Seguridad (sección 
 |---|---|
 | URL pública de la API | https://galaxia-soporte-api.onrender.com/api |
 | Comprobación del servidor | https://galaxia-soporte-api.onrender.com/up |
-| App instalable | APK de Expo EAS, enlace en [DESPLIEGUE.md](DESPLIEGUE.md#estado-actual-del-despliegue) |
+| App instalable (APK) | https://expo.dev/artifacts/eas/fTE_L7lalqMk1cQ6ejHRvIPkZQJGuh9x6hlNgmTtcBs.apk |
 | Contraseña de todas las cuentas | `password` |
 | Administrador | admin@galaxia.com |
 | Técnicos | tecnico@galaxia.com, tecnico2@galaxia.com |

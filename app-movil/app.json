@@ -31,7 +31,8 @@
     ],
     "scheme": "galaxiasoporte",
     "extra": {
-      "apiUrl": "http://10.0.2.2:8000/api"
+      "apiUrl": "http://10.0.2.2:8000/api",
+      "eas": { "projectId": "9f06aa87-cee1-4edb-a49c-d041d772dc11" }
     },
     "primaryColor": "#8B1A1A"
   }

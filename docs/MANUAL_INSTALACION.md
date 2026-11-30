@@ -23,7 +23,7 @@ Credenciales de prueba (contraseña `password` para todos):
 
 ## A. Instalar el APK en Android
 
-1. Abrir en el teléfono el enlace del APK generado con Expo EAS (ver la sección "Estado actual" de [DESPLIEGUE.md](DESPLIEGUE.md)) y pulsar **Install / Descargar**.
+1. Abrir en el teléfono el enlace del APK final, https://expo.dev/artifacts/eas/fTE_L7lalqMk1cQ6ejHRvIPkZQJGuh9x6hlNgmTtcBs.apk (o escanear el código QR de la [página del build](https://expo.dev/accounts/esleidermeza/projects/galaxia-soporte/builds/fdb0531a-4f34-41a4-992e-03d5a7eeac4c)), y pulsar **Install / Descargar**.
 2. Si Android lo pide, permitir **instalar aplicaciones de origen desconocido** para el navegador.
 3. Abrir **Galaxia Soporte** e iniciar sesión con una de las cuentas de prueba.
 
