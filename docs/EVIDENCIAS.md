@@ -44,7 +44,7 @@ Capturas del 26/11/2026 de la app (versión web en tamaño de teléfono, 390×84
 
 `php artisan test` en `backend/` ejecuta 24 pruebas: 13 de funcionalidad en [`tests/Feature/ApiTest.php`](../backend/tests/Feature/ApiTest.php) y 11 de seguridad en [`tests/Feature/SeguridadTest.php`](../backend/tests/Feature/SeguridadTest.php).
 
-Última ejecución (26/11/2026, PHP 8.3): **24 pruebas correctas, 199 verificaciones (assertions), 0 fallos**.
+Última ejecución (30/11/2026, PHP 8.3.6): **24 pruebas correctas, 199 verificaciones (assertions), 0 fallos**. La app móvil pasa `npm run typecheck` (TypeScript) y `npm run lint` (ESLint) sin errores.
 
 | Prueba | Qué verifica |
 |---|---|
@@ -78,7 +78,20 @@ Pruebas de seguridad (`SeguridadTest.php`):
 | `respuestas_incluyen_cabeceras_de_seguridad` | Cabeceras `nosniff`, `DENY` y límite de peticiones |
 | `errores_internos_no_muestran_detalles_en_produccion` | Un error 500 no revela SQL ni rutas |
 
-## 3. Despliegue en funcionamiento
+## 3. Prueba de punta a punta contra la API publicada
+
+El script [`pruebas/prueba-api.mjs`](pruebas/prueba-api.mjs) (Node.js 18+, sin dependencias) hace con la API real lo mismo que hace la app: inicia sesión con los tres roles, consulta panel, catálogos e inventario, registra un equipo (y comprueba la validación de código repetido), crea una solicitud, la asigna a un técnico, registra diagnóstico y solución, la cierra, consulta su historial y cierra sesión. También verifica los errores esperados (401, 403, 409, 422).
+
+```powershell
+node docs/pruebas/prueba-api.mjs                              # contra https://galaxia-soporte-api.onrender.com/api
+node docs/pruebas/prueba-api.mjs http://127.0.0.1:8000/api    # contra el backend local
+```
+
+Ejecución del 30/11/2026 contra el backend local (SQLite, datos de `migrate --seed`): **37 verificaciones correctas, 0 fallas**.
+
+Cada ejecución deja en la base de datos un equipo `PF-<fecha>` y una solicitud "PRUEBA FINAL no enciende", lo que demuestra que los datos se conservan en PostgreSQL.
+
+## 4. Despliegue en funcionamiento
 
 | Qué | Cómo comprobarlo |
 |---|---|
@@ -87,7 +100,7 @@ Pruebas de seguridad (`SeguridadTest.php`):
 | Datos persistentes | Crear un equipo o una solicitud desde el APK, cerrar la app, volver a entrar (o entrar desde otro teléfono): el registro sigue ahí porque está en PostgreSQL (Neon) |
 | APK | Enlace de descarga en [DESPLIEGUE.md](DESPLIEGUE.md#estado-actual-del-despliegue) |
 
-## 4. Guion para la demostración en vivo
+## 5. Guion para la demostración en vivo
 
 1. Instalar el APK en el teléfono y abrir la app (la primera respuesta puede tardar hasta un minuto si Render estaba dormido; conviene abrir https://galaxia-soporte-api.onrender.com/up unos minutos antes).
 2. Entrar como **usuario@galaxia.com** y crear una solicitud sobre un equipo. Cerrar sesión.
